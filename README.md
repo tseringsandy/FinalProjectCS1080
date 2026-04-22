@@ -1,0 +1,4 @@
+Hello! My name is Tsering Wangyle and this is my website.
+This is a website that showcases some of my favorite things about films, movies and music. There is a game page where you can press the button to print out a randomly choosen image from an array of images, and also a feedback form where in order to give feedback, you have to enter your name and if you liked my website or not. The website adds up to 5 linked pages that lead back to the home screen. It also has gifs, images and youtube videos with gifs and images in their own folder. All of the CSS style is in it's own folder too, with custom settings for each tag and classes. This project also uses the div tag to structure text as well. 
+
+DOM manipulation, functions, conditonals and arrays are used. A form is also created too.

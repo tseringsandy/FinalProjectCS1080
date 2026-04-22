@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="websiteStyle/style.css">
+    <a href="website.html" > <p> back to homepage </p></a>
+    <title>Document</title>
+</head>
+<body>
+    <!--The user can press the button to start a 5 second timer that 
+    shows a randomly picked image every time the button is pressed.-->
+    <h3>Do you want a random surpise? it will take <span id="time">5</span> seconds</h3>
+    <div class="gridStyle" id="grid"></div>
+
+    <button onclick="startTimerForImage()">Start timer</button>
+    <p id="message"></p>
+<script>
+    //Global variables, including the array of random images.
+    var score = 0
+    var secondsPassed = 0;
+    var totalTime = 5;
+    var imageTimer;
+    var listofRandomImages = ["randomImages/horse.jpg", "randomImages/rose.jpg", 
+    "randomImages/sunflower.jpg", "randomImages/bird.jpg", "randomImages/pig.jpg", "randomImages/patrick.jpg"];
+    function startTimerForImage() {
+      score = 0;
+      secondsPassed = 0;
+      document.getElementById("time").textContent = totalTime;
+      document.getElementById("message").textContent = "";
+      imageTimer = setInterval(runGameLoop, 1000);
+    }
+    
+    function runGameLoop() {
+      secondsPassed++;
+      if (secondsPassed >= totalTime) {
+        // Stop the timer after time is up and print a randomly choosen image
+        clearInterval(imageTimer);
+        var randomImage = listofRandomImages[Math.floor(Math.random() * listofRandomImages.length)];
+        document.getElementById("message").innerHTML = '<img src="' + randomImage
+        + '"alt="photo" height="200px">';
+        return;
+      }
+
+        // And update remaining time
+        document.getElementById("time").textContent = totalTime - secondsPassed;
+    }
+    </script>
+    
+</body>
+</html>

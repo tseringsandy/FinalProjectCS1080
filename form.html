@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="websiteStyle/style.css">
+    <a href="website.html" > <p> back to homepage </p></a>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Feedback</h1>
+    <!--User has to write their name.-->
+    <form action ="confirmation.html" method="GET"> 
+        <label for="flavor">Name</label>
+        <input type="text" id="name" name="name" required/>
+    <p>
+        <!--User can pick their favorite page on the website.-->
+        <label for="flavor" >Favorite page on my website</label>  
+        <select id="page" name="page" required>
+        <option value="Favorite Games" >favoriteGames</option>
+        <option value="Favorite Movies">favoriteMovies</option>
+        <option value="Music">music</option>
+        <option value="Game">game</option>
+        </select>
+    </p>
+    <p>
+        <!--User can pick if they were happy with my website or not.-->
+        <label for="container">Are you happy with my website?</label>
+        <br>
+        <input type="radio" id="cup" name="container" value="cup"required>
+        <label for="cup">Yes</label> 
+        
+        <input type="radio" id="cone" name="container" value="cone" required>
+        <label for="cone">No</label> 
+        <br>
+    </p>
+    <p>
+        <!--If the user wants to write extra feedback or anything, they can write it here in this optional box.-->
+        <label for="special">Feedback here:</label>
+        <br>
+        <textarea type="special" name="special" placeholder="type here"> </textarea>  
+        <br>
+    </p>
+    <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

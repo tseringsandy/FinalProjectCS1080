@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="websiteStyle/style.css">
+    <a href="website.html" > <p> back to homepage </p></a>    
+    <title>Document</title>
+</head>
+<body>
+    <h1>Feedback Confirmed</h1>
+    <p id="thankYouMessage"> </p>           
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const name = urlParams.get("name");
+        const page = urlParams.get("page");
+        const container = urlParams.get("container"); // Added this
+        const special = urlParams.get("special");
+        const message = `Thank you, ${name}, I have received your feedback! Thank you for your time and have a great day. 
+                        Favorite page: ${page} 
+                        Happy with the website: ${container} 
+                        Any feedback: ${special}`;
+
+    document.getElementById('thankYouMessage').innerText = message;
+    </script>
+    
+    <div class="flex-container">
+    <img src="randomImages\rose.jpg" alt="Centered">
+    </div>
+</body>
+</html>
